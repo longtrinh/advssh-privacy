@@ -1,6 +1,6 @@
 # Privacy Policy: Advanced SSH Client
 
-Effective date: 23/11/2026, 
+Effective date: 19/12/2026,
 Publisher: Long Trinh, contact: admin@tucthoi.com
 
 ## Summary
@@ -17,6 +17,9 @@ Everything below stays on your device, inside the app's private storage:
 - SSH private keys you generated or imported, and passwords you chose to save. These are encrypted
   with a key held by your device's Android Keystore, which the app cannot export.
 - Snippets (saved commands) and app settings.
+- Commands you typed in terminals, for history and suggestions, encrypted. You can switch this off and clear it.
+- Session logs, only if you turn them on; they are encrypted and deleted automatically after the number you set.
+- Keys of cloud accounts you add to list your servers, encrypted.
 - Session recordings, only if you start one; they are kept until you delete them.
 
 The app is excluded from Android cloud backup and device-to-device transfer. You can move your
@@ -29,9 +32,15 @@ Only what is needed to do what you ask, and only to the destinations you configu
 
 - The SSH servers, jump hosts and proxies you connect to receive the connection data needed for
   SSH: your username, your authentication response (password, signature or one-time code), the
-  commands you type and the files you transfer. All SSH traffic is encrypted.
+  commands you type and the files you transfer. SSH and Mosh traffic is encrypted. Telnet, for old equipment, is not
+  encrypted; it is used only for hosts you set up that way.
+- If you add a cloud account (Amazon Web Services, DigitalOcean or Microsoft Azure), the app asks that provider for
+  your list of servers when you tap Refresh, using the key you entered. It sends nothing else.
+- Share and Feedback open another app you choose, such as your email app, with a text you can read and change first.
+  Feedback can include the app version, Android version and phone model; you decide, and you send it yourself.
 - Links in terminal output open in your browser only after you confirm.
-- Files go to or come from the storage locations you pick in the system file picker.
+- Files go to or come from the storage locations you pick in the system file picker. If you turn on "Show servers in the
+  system file picker", other apps can open the server files you pick for them.
 
 The app does not use advertising IDs, does not collect location, contacts or device identifiers,
 and contains no third-party analytics or crash-reporting SDKs.
